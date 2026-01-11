@@ -19,11 +19,18 @@
 }
 
 body {
-  font-family: 'Cairo', sans-serif;
+  font-family: "Cairo", sans-serif;
   background-color: var(--bg-color);
-  background-image:
-    radial-gradient(circle at 20% 20%, rgba(102, 126, 234, 0.15) 0%, transparent 40%),
-    radial-gradient(circle at 80% 80%, rgba(118, 75, 162, 0.15) 0%, transparent 40%);
+  background-image: radial-gradient(
+      circle at 20% 20%,
+      rgba(102, 126, 234, 0.15) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(118, 75, 162, 0.15) 0%,
+      transparent 40%
+    );
   color: var(--text-primary);
   min-height: 100vh;
   padding: 20px;
@@ -108,7 +115,7 @@ header p {
 }
 
 .video-card.locked::before {
-  content: '🔒';
+  content: "??";
   position: absolute;
   top: 50%;
   left: 50%;
@@ -182,13 +189,13 @@ header p {
   transition: all 0.2s;
 }
 
-.checkbox-container input:checked+.custom-checkbox {
+.checkbox-container input:checked + .custom-checkbox {
   background: var(--accent);
   border-color: var(--accent);
 }
 
-.checkbox-container input:checked+.custom-checkbox::after {
-  content: '✓';
+.checkbox-container input:checked + .custom-checkbox::after {
+  content: "?";
   color: white;
   font-weight: bold;
 }
@@ -218,6 +225,8 @@ header p {
 .video-card {
   animation: fadeIn 0.6s ease forwards;
 }
+
+/* Reward Card Premium Styles */
 .reward-card {
   background: linear-gradient(135deg, #1e293b 0%, #334155 100%) !important;
   border: 3px solid var(--reward-gold) !important;
@@ -225,12 +234,12 @@ header p {
   position: relative;
   overflow: hidden;
   z-index: 1;
-  box-shadow: 0 0 50px rgba(251, 191, 36, 0.5), 
-              0 0 100px rgba(251, 191, 36, 0.2) !important;
+  box-shadow: 0 0 50px rgba(251, 191, 36, 0.5),
+    0 0 100px rgba(251, 191, 36, 0.2) !important;
 }
 
 .reward-card::before {
-  content: '';
+  content: "";
   position: absolute;
   top: -50%;
   left: -50%;
@@ -250,7 +259,7 @@ header p {
 }
 
 .reward-card::after {
-  content: '✨';
+  content: "?";
   position: absolute;
   top: 12px;
   right: 20px;
@@ -280,13 +289,17 @@ header p {
 }
 
 .reward-card .video-link {
-  background: linear-gradient(135deg, var(--reward-gold) 0%, var(--reward-amber) 100%) !important;
+  background: linear-gradient(
+    135deg,
+    var(--reward-gold) 0%,
+    var(--reward-amber) 100%
+  ) !important;
   color: #0f172a !important;
   font-weight: 800 !important;
   font-size: 1rem !important;
   padding: 14px 24px !important;
   box-shadow: 0 0 25px rgba(251, 191, 36, 0.5),
-              inset 0 0 10px rgba(255, 255, 255, 0.3) !important;
+    inset 0 0 10px rgba(255, 255, 255, 0.3) !important;
   transform: scale(1.01) !important;
   border: none !important;
   border-radius: 14px !important;
@@ -299,13 +312,18 @@ header p {
 }
 
 .reward-card .video-link::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: -100%;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
   animation: slide-shine 2.5s infinite;
   pointer-events: none;
   z-index: 10;
@@ -314,7 +332,7 @@ header p {
 .reward-card .video-link:hover {
   transform: scale(1.06) translateY(-2px) !important;
   box-shadow: 0 0 45px rgba(251, 191, 36, 0.8),
-              inset 0 0 15px rgba(255, 255, 255, 0.4) !important;
+    inset 0 0 15px rgba(255, 255, 255, 0.4) !important;
 }
 
 .reward-card .video-link:active {
@@ -349,145 +367,55 @@ header p {
 }
 
 @keyframes shimmer {
-  0% { transform: translateX(-100%) rotate(25deg); }
-  100% { transform: translateX(100%) rotate(25deg); }
+  0% {
+    transform: translateX(-100%) rotate(25deg);
+  }
+  100% {
+    transform: translateX(100%) rotate(25deg);
+  }
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg) scale(1); }
-  50% { transform: rotate(180deg) scale(1.15); }
-  100% { transform: rotate(360deg) scale(1); }
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.15);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
 }
 
 @keyframes pulse-text {
-  0%, 100% { 
+  0%,
+  100% {
     text-shadow: 0 0 15px rgba(251, 191, 36, 0.4);
   }
-  50% { 
+  50% {
     text-shadow: 0 0 30px rgba(251, 191, 36, 0.7);
   }
 }
 
 @keyframes slide-shine {
-  0% { left: -100%; }
-  100% { left: 100%; }
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
 }
 
 @keyframes floatReward {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-12px); }
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
 }
 
 .reward-card:not(.locked) {
   animation: floatReward 3s ease-in-out infinite, fadeIn 0.6s ease forwards !important;
 }
-
-@keyframes shimmer {
-  0% { transform: translateX(-100%) rotate(25deg); }
-  100% { transform: translateX(100%) rotate(25deg); }
-}
-
-@keyframes spin {
-  0% { transform: rotate(0deg) scale(1); }
-  50% { transform: rotate(180deg) scale(1.2); }
-  100% { transform: rotate(360deg) scale(1); }
-}
-
-@keyframes pulse-text {
-  0%, 100% { 
-    text-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
-    letter-spacing: 2px;
-  }
-  50% { 
-    text-shadow: 0 0 40px rgba(251, 191, 36, 0.6);
-    letter-spacing: 3px;
-  }
-}
-
-@keyframes slide-shine {
-  0% { left: -100%; }
-  100% { left: 100%; }
-}
-
-@keyframes floatReward {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-15px); }
-}
-
-.reward-card:not(.locked) {
-  animation: floatReward 3s ease-in-out infinite, fadeIn 0.6s ease forwards !important;
-}
- / *   R e w a r d   C a r d   P r e m i u m   S t y l e s   * / 
- . r e w a r d - c a r d   { 
-     b a c k g r o u n d :   l i n e a r - g r a d i e n t ( 1 3 5 d e g ,   # 1 e 2 9 3 b   0 % ,   # 3 3 4 1 5 5   1 0 0 % )   ! i m p o r t a n t ; 
-     b o r d e r :   2 p x   s o l i d   # f b b f 2 4   ! i m p o r t a n t ; 
-     p o s i t i o n :   r e l a t i v e ; 
-     o v e r f l o w :   h i d d e n ; 
-     z - i n d e x :   1 ; 
- } 
- 
- . r e w a r d - c a r d : : a f t e r   { 
-     c o n t e n t :   ' ' ; 
-     p o s i t i o n :   a b s o l u t e ; 
-     t o p :   - 5 0 % ; 
-     l e f t :   - 5 0 % ; 
-     w i d t h :   2 0 0 % ; 
-     h e i g h t :   2 0 0 % ; 
-     b a c k g r o u n d :   l i n e a r - g r a d i e n t ( 
-         4 5 d e g , 
-         t r a n s p a r e n t   4 5 % , 
-         r g b a ( 2 5 1 ,   1 9 1 ,   3 6 ,   0 . 1 )   4 8 % , 
-         r g b a ( 2 5 1 ,   1 9 1 ,   3 6 ,   0 . 4 )   5 0 % , 
-         r g b a ( 2 5 1 ,   1 9 1 ,   3 6 ,   0 . 1 )   5 2 % , 
-         t r a n s p a r e n t   5 5 % 
-     ) ; 
-     a n i m a t i o n :   s h i m m e r   4 s   i n f i n i t e ; 
-     p o i n t e r - e v e n t s :   n o n e ; 
-     z - i n d e x :   0 ; 
- } 
- 
- . r e w a r d - c a r d   . c a r d - c o n t e n t   { 
-     p o s i t i o n :   r e l a t i v e ; 
-     z - i n d e x :   1 ; 
- } 
- 
- . r e w a r d - c a r d   h 3   { 
-     b a c k g r o u n d :   l i n e a r - g r a d i e n t ( t o   r i g h t ,   # f b b f 2 4 ,   # f 5 9 e 0 b ) ; 
-     - w e b k i t - b a c k g r o u n d - c l i p :   t e x t ; 
-     - w e b k i t - t e x t - f i l l - c o l o r :   t r a n s p a r e n t ; 
-     f o n t - w e i g h t :   8 0 0 ; 
-     f o n t - s i z e :   1 . 6 r e m ; 
-     l e t t e r - s p a c i n g :   1 p x ; 
- } 
- 
- . r e w a r d - c a r d   . v i d e o - l i n k   { 
-     b a c k g r o u n d :   l i n e a r - g r a d i e n t ( 1 3 5 d e g ,   # f b b f 2 4   0 % ,   # d 9 7 7 0 6   1 0 0 % )   ! i m p o r t a n t ; 
-     c o l o r :   # 0 f 1 7 2 a   ! i m p o r t a n t ; 
-     f o n t - w e i g h t :   8 0 0   ! i m p o r t a n t ; 
-     f o n t - s i z e :   1 . 2 r e m   ! i m p o r t a n t ; 
-     b o x - s h a d o w :   0   0   2 0 p x   r g b a ( 2 4 5 ,   1 5 8 ,   1 1 ,   0 . 4 ) ; 
-     t r a n s f o r m :   s c a l e ( 1 . 0 2 ) ; 
-     b o r d e r :   n o n e ; 
- } 
- 
- . r e w a r d - c a r d   . v i d e o - l i n k : h o v e r   { 
-     t r a n s f o r m :   s c a l e ( 1 . 0 5 ) ; 
-     b o x - s h a d o w :   0   0   3 0 p x   r g b a ( 2 4 5 ,   1 5 8 ,   1 1 ,   0 . 6 ) ; 
- } 
- 
- @ k e y f r a m e s   s h i m m e r   { 
-     0 %   {   t r a n s f o r m :   t r a n s l a t e X ( - 1 0 0 % )   r o t a t e ( 2 5 d e g ) ;   } 
-     1 0 0 %   {   t r a n s f o r m :   t r a n s l a t e X ( 1 0 0 % )   r o t a t e ( 2 5 d e g ) ;   } 
- } 
- 
- @ k e y f r a m e s   f l o a t R e w a r d   { 
-     0 % ,   1 0 0 %   {   t r a n s f o r m :   t r a n s l a t e Y ( 0 ) ;   } 
-     5 0 %   {   t r a n s f o r m :   t r a n s l a t e Y ( - 1 0 p x ) ;   } 
- } 
- 
- . r e w a r d - c a r d : n o t ( . l o c k e d )   { 
-     a n i m a t i o n :   f l o a t R e w a r d   4 s   e a s e - i n - o u t   i n f i n i t e ,   f a d e I n   0 . 6 s   e a s e   f o r w a r d s   ! i m p o r t a n t ; 
- } 
- 
- 
- 
